@@ -28,15 +28,11 @@
 
 <!-- ==================== SOCIAL & STATS BADGES ==================== -->
 
+<!-- ==================== SOCIAL & STATS BADGES ==================== -->
+
 <div align="center">
 
-<a href="https://byrap.id" target="_blank"><img src="https://img.shields.io/badge/Portfolio-byrap.id-B8E699?style=for-the-badge&logo=googlechrome&logoColor=111613&labelColor=181E1A" alt="Portfolio" /></a>
-
-<a href="https://www.linkedin.com/in/rifqi-arya-putra/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-B8E699?style=for-the-badge&logo=linkedin&logoColor=111613&labelColor=181E1A" alt="LinkedIn" /></a>
-
-<a href="mailto:boocyncode@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-B8E699?style=for-the-badge&logo=gmail&logoColor=111613&labelColor=181E1A" alt="Email" /></a>
-
-<a href="https://instagram.com/_aryaputra__" target="_blank"><img src="https://img.shields.io/badge/Instagram-@__aryaputra____-B8E699?style=for-the-badge&logo=instagram&logoColor=111613&labelColor=181E1A" alt="Instagram" /></a>
+<a href="https://byrap.id" target="_blank"><img src="https://img.shields.io/badge/Portfolio-byrap.id-B8E699?style=for-the-badge&logo=googlechrome&logoColor=B8E699&labelColor=181E1A" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/rifqi-arya-putra/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-B8E699?style=for-the-badge&logo=linkedin&logoColor=B8E699&labelColor=181E1A" alt="LinkedIn" /></a> <a href="mailto:boocyncode@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-B8E699?style=for-the-badge&logo=gmail&logoColor=B8E699&labelColor=181E1A" alt="Email" /></a> <a href="https://instagram.com/_aryaputra__" target="_blank"><img src="https://img.shields.io/badge/Instagram-@__aryaputra____-B8E699?style=for-the-badge&logo=instagram&logoColor=B8E699&labelColor=181E1A" alt="Instagram" /></a>
 
 </div>
 
